@@ -8,6 +8,12 @@ Articles from [thaidtvvisa.com](https://thaidtvvisa.com/).
 
 <!-- LATEST:START -->
 
+### [Minor clinic visits keep pulling cash straight out of your pocket](https://thaidtvvisa.com/)
+
+Minor clinic visits in Thailand can drain personal savings if basic insurance excludes outpatient care. Standard travel policies often skip routine doctor visits, forcing remote workers to pay cash for medical bills. Choosing a plan with full basic insurance clinic coverage protects you from unexpected expenses and keeps your finances secure while you live and work abroad.
+
+*December 6, 2026 · EN*
+
 ### [Missing signatures on remote contracts risk immediate rejection](https://thaidtvvisa.com/)
 
 Missing signatures on remote contracts risk immediate rejection for your Thai DTV application. Confirming official employer signatures and permission clauses prevents visa rejections and protects you from repeated document resubmissions.
