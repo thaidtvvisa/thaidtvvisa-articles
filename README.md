@@ -8,6 +8,12 @@ Articles from [thaidtvvisa.com](https://thaidtvvisa.com/).
 
 <!-- LATEST:START -->
 
+### [Border interrogation threatens your continuous stay in Thailand](https://thaidtvvisa.com/)
+
+Border questioning during back to back visa exemptions creates constant stress for travelers relying on repeated unverified entries. You can stop worrying about immigration denial and avoidable rebookings by securing a formal pre-arranged tourist visa before you travel. A structured document review service checks your financial proof and embassy paperwork against official requirements to ensure full compliance. This preparation eliminates the uncertainty of border crossings so you can enter Thailand with confidence.
+
+*December 10, 2026 · EN*
+
 ### [Nervous about document scrutiny on a visa-free entry](https://thaidtvvisa.com/)
 
 Staying in Thailand for more than thirty days requires proper entry documentation to avoid strict immigration checks at border control. Relying on visa exemptions can lead to questioning, unexpected flight rebookings, and denied entry.
